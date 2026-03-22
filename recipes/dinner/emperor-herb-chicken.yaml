@@ -1,0 +1,119 @@
+# Emperor Herb Chicken (Ayam Ciakpo)
+# 药膳鸡 / Yao Shan Ji
+# Traditional Chinese herbal chicken soup
+
+## Metadata
+meal_type: dinner
+cuisine: chinese
+prep_time: 10 minutes
+cook_time: 90 minutes
+servings: 4-5
+tags:
+  - herbal
+  - soup
+  - chinese
+  - healthy
+  - ayam-kampung
+
+## Description
+Classic Chinese medicinal chicken soup (Ayam Ciakpo / Yao Shan Ji) traditionally consumed for health recovery, postpartum mothers, and general wellness. Clear, aromatic broth with tender chicken infused with traditional Chinese herbs.
+
+## Notes
+- Ayam kampung (free-range chicken) gives better flavor and clearer broth
+- Dang Gui (Angelica) has strong medicinal flavor - use sparingly if new to this
+- Mushroom stock replaces MSG for natural umami
+- Leftover soup can be used as soup base for noodles
+
+## Ingredients (Metric)
+# Chicken
+chicken:
+  item: ayam kampung (whole)
+  amount: 1
+  unit: whole
+  notes: about 1 kg, cut into 6-8 pieces
+
+# Essential Herbs
+herbs:
+  - item: angco (red dates)
+    amount: 8-10
+    unit: pieces
+  - item: kici (goji berries)
+    amount: 1
+    unit: tbsp
+  - item: huang qi (astragalus root)
+    amount: 3-4
+    unit: slices
+  - item: dang shen (codonopsis)
+    amount: 2-3
+    unit: pieces
+  - item: dang gui (angelica root)
+    amount: 2-3
+    unit: slices
+    notes: Strong flavor, don't overdo!
+  - item: huai shan (chinese yam)
+    amount: 3-4
+    unit: slices
+
+# Aromatics
+aromatic:
+  - item: garlic
+    amount: 5-6
+    unit: cloves
+    notes: smashed, keep whole
+  - item: ginger
+    amount: 1
+    unit: thumb
+    notes: sliced
+  - item: leek/scallion
+    amount: 2
+    unit: stalks
+
+# Seasoning
+seasoning:
+  - item: salt
+    amount: 1-2
+    unit: tsp
+  - item: mushroom stock powder
+    amount: 1
+    unit: tsp
+    notes: optional, replaces MSG
+  - item: soy sauce
+    amount: 1
+    unit: tbsp
+    notes: optional
+
+# Liquid
+liquid:
+  - item: water
+    amount: 1.5-2
+    unit: liters
+
+## Instructions
+
+### Prep
+1. Blanch chicken in boiling water for 2 minutes. Discard water and rinse chicken. This removes scum and gamey smell.
+
+### Cook (Pot Method - 1-1.5 hours)
+2. In clean pot: add chicken + all herbs + aromatics + water
+3. Bring to boil over medium-high heat
+4. Reduce to low heat, cover, and skim off any foam that rises to surface
+5. Simmer gently for **1 to 1.5 hours** until chicken is tender
+6. Season with salt and mushroom stock in the last 15 minutes
+7. Garnish with scallions before serving
+
+### Alternative: Steaming Method (Tim) - 2 hours
+1. Place chicken in heatproof bowl
+2. Add all herbs + garlic + ginger
+3. Pour water to cover chicken
+4. Steam in double boiler or steamer for **1.5-2 hours**
+5. Season with salt in last 15 mins
+6. Garnish with scallions before serving
+
+### Optional Additions
+- Add 1 tbsp dried shiitake mushrooms (soaked and sliced) for more umami
+- Add a splash of Shaoxing wine (angciu) in the last 5 minutes for aromatic depth
+- Serve with steamed rice or noodles for a complete meal
+
+## Source
+Traditional Chinese recipe, Research from Indonesian Cookpad community, Youtube: HomeCook TV, Sulya Cooks
+

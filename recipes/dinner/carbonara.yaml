@@ -1,0 +1,41 @@
+name: Spaghetti Carbonara
+cuisine: Italian
+type: dinner
+servings: 4
+thumbnail: images/carbonara-thumb.jpg
+ingredients:
+  - item: spaghetti pasta
+    grams: 400
+  - item: eggs
+    grams: 200
+  - item: pancetta or guanciale
+    grams: 150
+  - item: parmesan cheese
+    grams: 100
+  - item: black pepper
+    grams: 5
+  - item: salt
+    grams: 5
+pictures:
+  - images/carbonara-1.jpg
+  - images/carbonara-2.jpg
+instructions: |
+  ## Preparation
+
+  This authentic Roman dish requires **no cream** — the sauce comes from eggs and cheese.
+
+  ### Pro Tip
+  > Use room temperature eggs and work quickly off the heat to avoid scrambling!
+
+  ## Steps
+
+  1. **Boil water** — Bring a large pot of salted water to boil
+  2. **Cook pasta** — Add spaghetti, cook until al dente (about 10 min)
+  3. **Render fat** — Cook pancetta in a large pan until crispy
+  4. **Mix eggs** — Whisk eggs with grated Parmesan and pepper
+  5. **Combine** — Remove pan from heat, add hot pasta to pancetta
+  6. **Add sauce** — Pour egg mixture over pasta, toss quickly
+  7. **Season** — Add more cheese or pepper to taste
+  8. **Serve immediately** — Enjoy hot!
+
+  **Buon appetito!** 🍝
